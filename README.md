@@ -2,6 +2,20 @@
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
 
+## About this project
+Este projeto demonstra diferentes formas de utilização da diretiva estrutural `ngFor` no Angular. A tabela exibe dinamicamente informações dos usuários enquanto aplica estilos e comportamentos condicionados aos recursos auxiliares da diretiva.
+
+## Recursos do ngFor utilizados
+`index` Representa o índice atual do item dentro do array.
+
+`first` É um valor booleano que indica se o item é o primeiro da lista.
+
+`last` É um valor booleano que indica se o item é o último da lista.
+
+`odd` Booleano que identifica se o item está em uma posição ímpar da lista.
+
+`even` Booleano que identifica se o item está em uma posição par da lista.
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
